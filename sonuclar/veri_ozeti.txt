@@ -1,0 +1,27 @@
+Satır sayısı: 1338
+Sütun sayısı: 7
+Eksik değer sayısı: 0
+Tekrar eden satır sayısı: 1
+
+Sayısal sütunların özeti:
+           age      bmi  children   charges
+count  1338.00  1338.00   1338.00   1338.00
+mean     39.21    30.66      1.09  13270.42
+std      14.05     6.10      1.21  12110.01
+min      18.00    15.96      0.00   1121.87
+25%      27.00    26.30      0.00   4740.29
+50%      39.00    30.40      1.00   9382.03
+75%      51.00    34.69      2.00  16639.91
+max      64.00    53.13      5.00  63770.43
+
+Sigara kullanımına göre ortalama ücret ($):
+smoker
+no      8434.0
+yes    32050.0
+
+Bölgelere göre ortalama ücret ($):
+region
+northeast    13406.0
+northwest    12418.0
+southeast    14735.0
+southwest    12347.0

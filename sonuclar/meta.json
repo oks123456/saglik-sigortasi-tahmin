@@ -1,0 +1,72 @@
+{
+  "olusturma": "2026-12-13 13:33",
+  "kat_sayisi": 5,
+  "en_iyi_3": [
+    "XGBoost",
+    "Gradient Boosting",
+    "Polinom Regresyon"
+  ],
+  "ana_model": "Voting (ilk 3)",
+  "uygulama_modelleri": [
+    {
+      "ad": "XGBoost",
+      "dosya": "xgboost.joblib",
+      "tur": "tekil",
+      "RMSE": 4560.6484375,
+      "MAE": 2535.429248046875,
+      "R2": 0.8536961674690247,
+      "hata_q10": -2870.834335000002,
+      "hata_q90": 1552.8771368749992
+    },
+    {
+      "ad": "Gradient Boosting",
+      "dosya": "gradient_boosting.joblib",
+      "tur": "tekil",
+      "RMSE": 4569.3731374278905,
+      "MAE": 2535.8695464796792,
+      "R2": 0.8527877109133433,
+      "hata_q10": -2711.900666790129,
+      "hata_q90": 1604.4007459012248
+    },
+    {
+      "ad": "Polinom Regresyon",
+      "dosya": "polinom_regresyon.joblib",
+      "tur": "tekil",
+      "RMSE": 4834.484618828786,
+      "MAE": 2913.0052464089044,
+      "R2": 0.8353250254566662,
+      "hata_q10": -2754.886378154393,
+      "hata_q90": 5343.110350317417
+    },
+    {
+      "ad": "Voting (ilk 3)",
+      "dosya": "voting_(ilk_3).joblib",
+      "tur": "topluluk",
+      "RMSE": 4506.465758447386,
+      "MAE": 2526.3444655724634,
+      "R2": 0.8567463141278052,
+      "hata_q10": -2554.0486965695923,
+      "hata_q90": 2107.5289050829133
+    },
+    {
+      "ad": "Stacking (ilk 3)",
+      "dosya": "stacking_(ilk_3).joblib",
+      "tur": "topluluk",
+      "RMSE": 4511.31027756391,
+      "MAE": 2508.806303135981,
+      "R2": 0.8565255488386176,
+      "hata_q10": -2500.1351948746433,
+      "hata_q90": 1757.1184371132085
+    }
+  ],
+  "siniflandirma": {
+    "esik": 16639.912515,
+    "model": "Lojistik Regresyon",
+    "dosya": "siniflandirici.joblib"
+  },
+  "veri": {
+    "satir": 1338,
+    "ucret_min": 1121.8739,
+    "ucret_max": 63770.42801
+  }
+}

@@ -1,0 +1,9 @@
+﻿Model,Yöntem,MAE,RMSE,R2,Eğitim sayısı,Süre (sn)
+Doğrusal Regresyon,5-katlı,4203.3559,6082.2545,0.7476,5,5.275
+Doğrusal Regresyon,Leave-one-out,4202.0902,6087.388,0.7471,1338,10.7214
+Ridge,5-katlı,4212.433,6082.3527,0.7475,5,0.0607
+Ridge,Leave-one-out,4209.5151,6087.401,0.7471,1338,4.1042
+Polinom Regresyon,5-katlı,2912.753,4841.5903,0.84,5,0.0668
+Polinom Regresyon,Leave-one-out,2921.0821,4862.482,0.8387,1338,4.9671
+KNN,5-katlı,4151.3767,6989.3275,0.6666,5,0.1959
+KNN,Leave-one-out,3910.6061,6665.8595,0.6968,1338,4.2168
